@@ -1,611 +1,714 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zaineb HERBAG — Assistante maternelle agréée à Antony (92160)</title>
-  <meta name="description" content="Livret et projet d'accueil de Zaineb HERBAG, assistante maternelle agréée pour 2 enfants à Antony (4, parvis du Breuil, 92160). Cadre bienveillant, motricité libre et pédagogies douces.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projet d'accueil – Zaineb Herbag, assistante maternelle agréée à Antony</title>
+  <meta name="description" content="Projet d'accueil de Zaineb Herbag, assistante maternelle agréée à Antony (92160) : espaces, pédagogie, sécurité, journée type, familiarisation et lien avec les parents.">
+  <meta name="theme-color" content="#5f7a61">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <a class="skip-link" href="#contenu">Aller directement au contenu</a>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
+  <!-- ============ EN-TÊTE / NAVIGATION ============ -->
   <header class="site-header" id="haut">
     <div class="container header-inner">
-      <a href="#haut" class="brand" aria-label="Accueil - Zaineb HERBAG">
-        <span class="brand-mark" aria-hidden="true">ZH</span>
-        <span class="brand-text">
-          <strong>Zaineb HERBAG</strong>
-          <small>Assistante maternelle agréée • Antony</small>
-        </span>
+      <a class="brand" href="#presentation" aria-label="Zaineb Herbag – retour à la présentation">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <path d="M5 37V20C5 11.7 11.7 5 20 5s15 6.7 15 15v17z" fill="#5f7a61"/>
+          <circle cx="20" cy="23" r="6.5" fill="#efc66b"/>
+        </svg>
+        <span class="brand-text">Zaineb Herbag<small>Assistante maternelle agréée</small></span>
       </a>
 
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Ouvrir le menu de navigation">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="sr-only">Menu</span>
+        <span class="bars" aria-hidden="true"></span>
       </button>
 
-      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+      <nav class="main-nav" id="menu" aria-label="Navigation principale">
         <ul>
           <li><a href="#presentation">Présentation</a></li>
-          <li><a href="#pedagogie">Pédagogie</a></li>
           <li><a href="#espaces">Espaces</a></li>
+          <li><a href="#eveil">Éveil &amp; sorties</a></li>
+          <li><a href="#bien-etre">Bien-être</a></li>
           <li><a href="#vigilance">Vigilance</a></li>
-          <li><a href="#journee">Journée &amp; Éveil</a></li>
+          <li><a href="#journee">Journée type</a></li>
+          <li><a href="#familiarisation">Familiarisation</a></li>
           <li><a href="#parents">Parents</a></li>
-          <li><a href="#contact">Contact</a></li>
         </ul>
-        <button type="button" class="btn btn-print js-print-btn" title="Imprimer ou enregistrer en PDF">
-          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="6 9 6 2 18 2 18 9"></polyline>
-            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-            <rect x="6" y="14" width="12" height="8"></rect>
-          </svg>
-          <span>Imprimer / PDF</span>
+        <button class="btn btn-print" type="button" data-print>
+          <svg class="ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7V3h10v4M5 14H3V8h14v6h-2M5 12h10v5H5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          Imprimer / PDF
         </button>
       </nav>
     </div>
   </header>
 
   <main id="contenu">
-    <!-- HERO -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <p class="eyebrow">Livret d’accueil personnalisé • 4, parvis du Breuil, 92160 Antony</p>
-          <h1 id="hero-title">Un cocon bienveillant pour grandir à son rythme</h1>
-          <p class="lead">
-            Je suis <strong>Zaineb HERBAG</strong>, assistante maternelle agréée pour <strong>2 enfants</strong> à Antony.
-            Ce projet d’accueil vous présente mon cadre de vie, mes valeurs éducatives et l’organisation pensée pour
-            offrir à votre enfant sécurité affective, autonomie et sérénité.
-          </p>
-          <div class="hero-badges">
-            <span class="badge">Agrément pour 2 enfants</span>
-            <span class="badge">Maison F3 non-fumeur &amp; sans animaux</span>
-            <span class="badge">Formation initiale &amp; SST à jour</span>
-          </div>
-          <div class="hero-actions">
-            <a href="#espaces" class="btn btn-primary">Découvrir les espaces</a>
-            <a href="#parents" class="btn btn-secondary">La familiarisation en 2 semaines</a>
-          </div>
-        </div>
-        <div class="hero-media">
-          <figure class="hero-figure">
-            <img src="assets/images/hero-accueil.png" alt="Présentation chaleureuse de l'espace d'accueil de Zaineb HERBAG à Antony" loading="eager">
-          </figure>
-        </div>
-      </div>
 
-      <div class="container">
-        <div class="steps-strip" aria-label="Les 7 étapes du livret d'accueil">
-          <a href="#presentation" class="step-pill"><span>01</span> Présentation</a>
-          <a href="#espaces" class="step-pill"><span>02</span> Espaces</a>
-          <a href="#journee" class="step-pill"><span>03</span> Éveil &amp; Jeux</a>
-          <a href="#pedagogie" class="step-pill"><span>04</span> Bien-être</a>
-          <a href="#journee" class="step-pill"><span>05</span> Journée type</a>
-          <a href="#parents" class="step-pill"><span>06</span> Familiarisation</a>
-          <a href="#parents" class="step-pill"><span>07</span> Lien parents</a>
+    <!-- ============ 1. PRÉSENTATION & ACCUEIL ============ -->
+    <section class="hero" id="presentation" aria-labelledby="titre-hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Livret d'accueil personnalisé</p>
+          <h1 id="titre-hero">Projet d'accueil</h1>
+          <p class="lead">Offrir à votre enfant un cadre <strong>sécurisant, bienveillant</strong> et adapté à son rythme, et poser ensemble des repères clairs fondés sur la confiance et l'écoute mutuelle.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Me contacter</a>
+            <a class="btn btn-ghost" href="#espaces">Découvrir les espaces</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <figure class="hero-figure">
+            <img src="assets/images/hero-accueil.jpg" alt="Illustration d'un coin de jeux chaleureux : bibliothèque en bois, tapis moelleux, table et chaises d'enfant" width="1099" height="1024">
+          </figure>
+          <ul class="chips" aria-label="Points clés">
+            <li>Agrément pour 2 enfants</li>
+            <li>Antony (92160)</li>
+            <li>Logement non-fumeur</li>
+            <li>Sans animaux</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- 01. PRESENTATION & CADRE DE VIE -->
-    <section class="section" id="presentation" aria-labelledby="presentation-title">
+    <section class="section" id="qui" aria-labelledby="titre-qui">
       <div class="container">
-        <div class="section-header">
-          <p class="section-tag">01. Présentation &amp; Accueil</p>
-          <h2 id="presentation-title">Qui suis-je et où j’accueille votre enfant</h2>
-          <p class="section-intro">
-            Établir ensemble des repères clairs fondés sur la confiance, l’écoute mutuelle et le respect du rythme individuel de chaque enfant.
-          </p>
-        </div>
+        <header class="section-head reveal">
+          <h2 id="titre-qui">Qui suis-je ?</h2>
+          <p>Profil, foyer et agrément</p>
+        </header>
 
-        <div class="cards-grid cards-3">
-          <article class="card">
-            <h3>Profil &amp; Agrément</h3>
-            <ul class="clean-list">
-              <li><strong>Zaineb HERBAG</strong>, 32 ans.</li>
-              <li>Assistante maternelle agréée pour l’accueil de <strong>2 enfants</strong>.</li>
-              <li>Formation initiale d’assistante maternelle validée.</li>
-              <li>Formation <strong>SST</strong> (Sauveteur Secouriste du Travail) à jour.</li>
+        <div class="who reveal">
+          <article class="who-card who-main still">
+            <h3 class="gl gl-arch">Identité &amp; agrément</h3>
+            <ul class="ticks">
+              <li><strong>Zaineb Herbag</strong>, 32 ans.</li>
+              <li>Assistante maternelle agréée pour <strong>2 enfants</strong>.</li>
+              <li>Formation initiale d'assistante maternelle et formation <abbr title="Sauveteur Secouriste du Travail">SST</abbr> à jour.</li>
             </ul>
           </article>
-
-          <article class="card">
-            <h3>Cadre de vie à Antony</h3>
-            <ul class="clean-list">
-              <li>Adresse : <strong>4, parvis du Breuil, 92160 Antony</strong>.</li>
-              <li>Maison <strong>F3</strong> lumineuse et aménagée pour la petite enfance.</li>
-              <li>Vie de famille calme avec mon mari et notre fille de <strong>34 mois</strong>.</li>
-              <li>Environnement strictement <strong>non-fumeur et sans animaux</strong>.</li>
+          <article class="who-card who-home">
+            <h3 class="gl gl-block">Cadre de vie</h3>
+            <ul class="ticks">
+              <li>Maison F3 au <address class="inline">4, parvis du Breuil, 92160 Antony</address></li>
+              <li>Vie de famille avec mon mari et notre fille de 34 mois.</li>
+              <li>Logement <strong>non-fumeur</strong> et <strong>sans animaux</strong>.</li>
             </ul>
           </article>
-
-          <article class="card">
-            <h3>Mes motivations</h3>
-            <ul class="clean-list">
-              <li>Une écoute bienveillante et disponible au quotidien.</li>
-              <li>Le respect absolu du rythme biologique et affectif de chaque enfant.</li>
-              <li>Un accompagnement doux vers l’autonomie et la confiance en soi.</li>
+          <article class="who-card who-why">
+            <h3 class="gl gl-disc">Mes motivations</h3>
+            <ul class="ticks">
+              <li>Écoute bienveillante au quotidien.</li>
+              <li>Respect du rythme individuel de chaque enfant.</li>
+              <li>Accompagnement vers l'autonomie.</li>
             </ul>
           </article>
         </div>
 
-        <aside class="callout callout-sage" aria-label="Charte nationale pour l'accueil du jeune enfant">
-          <div class="callout-icon" aria-hidden="true">🌿</div>
-          <div>
-            <h3>En accord avec la Charte nationale pour l’accueil du jeune enfant</h3>
-            <p>
-              Mon accueil s’inscrit dans les principes de la <strong>Charte nationale pour l’accueil du jeune enfant</strong> :
-              sécurité affective, respect du rythme de chaque enfant, soutien à l’autonomie, éveil culturel et artistique,
-              inclusion et partenariat de confiance avec les parents.
-            </p>
+        <aside class="note reveal">
+          <h3>Charte nationale pour l'accueil du jeune enfant</h3>
+          <p>Mon accueil s'inscrit dans les principes de la <strong>charte nationale pour l'accueil du jeune enfant</strong> : respect de l'enfant et de ses besoins, bienveillance, écoute des parents et qualité de l'environnement proposé.</p>
+        </aside>
+
+        <div class="steps-overview reveal">
+          <h3>Les 7 étapes de ce livret</h3>
+          <ol>
+            <li><a href="#presentation"><b>Présentation</b> <span>profil, foyer et agrément</span></a></li>
+            <li><a href="#espaces"><b>Aperçu</b> <span>des espaces dédiés aux enfants</span></a></li>
+            <li><a href="#eveil"><b>Éveil</b> <span>jouets et activités d'éveil</span></a></li>
+            <li><a href="#bien-etre"><b>Bien-être</b> <span>sécurité affective et développement émotionnel</span></a></li>
+            <li><a href="#journee"><b>Journée type</b> <span>rythme quotidien et repères</span></a></li>
+            <li><a href="#familiarisation"><b>Familiarisation</b> <span>adaptation douce sur 2 semaines</span></a></li>
+            <li><a href="#parents"><b>Lien avec les parents</b> <span>transmissions et suivi administratif</span></a></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. ESPACES D'ACCUEIL ============ -->
+    <section class="section section-alt" id="espaces" aria-labelledby="titre-espaces">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="titre-espaces">Aperçu des espaces dédiés aux enfants</h2>
+          <p>Chaque moment de la journée a son espace, clair et repérable.</p>
+        </header>
+
+        <!-- Espaces avec photos issues de la présentation -->
+        <div class="prints reveal">
+          <figure class="print">
+            <img class="pos-jeux" src="assets/images/espace-jeux.jpg" alt="Espace de jeux : tapis de motricité en mousse, tapis d'éveil, cuisine en bois, bibliothèque de livres et cocon de coussins" loading="lazy" width="1200" height="1200">
+            <figcaption>
+              <h3>Espace de jeux</h3>
+              <p>Tapis de motricité, coin lecture, dînette et jouets accessibles.</p>
+            </figcaption>
+          </figure>
+          <figure class="print">
+            <img src="assets/images/espace-change.jpg" alt="Espace de change : tapis à langer et deux paniers individuels contenant couches et serviettes" loading="lazy" width="1200" height="1200">
+            <figcaption>
+              <h3>Espace de change</h3>
+              <p>Tapis à langer sécurisé et paniers individuels pour les affaires de chaque enfant.</p>
+            </figcaption>
+          </figure>
+          <figure class="print">
+            <img class="pos-dortoir" src="assets/images/dortoir.jpg" alt="Dortoir : lits couchettes adaptés, fenêtre, commode et thermomètre mural" loading="lazy" width="1200" height="1200">
+            <figcaption>
+              <h3>Dortoir</h3>
+              <p>Lits adaptés, gigoteuses de saison et température ambiante de 18 à 22 °C.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <h3 class="subtitle">Le détail de chaque espace</h3>
+        <div class="rooms reveal">
+          <article class="room r-accueil">
+            <h4 class="gl gl-half">Espace d'accueil</h4>
+            <ul class="ticks">
+              <li>Porte-vêtements pour enfants.</li>
+              <li>Petit tabouret pour enlever les chaussures, puis porte-chaussures.</li>
+              <li>Espace dédié à la <strong>transmission avec les parents</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="room r-jeux still">
+            <h4 class="gl gl-arch">Espace jeux &amp; motricité</h4>
+            <ul class="ticks">
+              <li><strong>Jeux libres</strong> : armoire de rangement avec jouets accessibles, livres, poupées et peluches.</li>
+              <li><strong>Dînette</strong> avec accessoires.</li>
+              <li><strong>Espace calme</strong> : petit tapis et coussins pour faire un cocon et s'apaiser.</li>
+              <li><strong>Jeux d'activités</strong> : table pour les activités manuelles et artistiques.</li>
+              <li><strong>Grand tapis sécurisé</strong> pour les bébés, afin de se développer à leur rythme.</li>
+            </ul>
+          </article>
+
+          <article class="room r-change">
+            <h4 class="gl gl-block">Espace change</h4>
+            <ul class="ticks">
+              <li>Tapis à langer avec panier.</li>
+              <li>Chaque enfant a ses serviettes, couches et produits séparés.</li>
+              <li>Couches jetées à la poubelle ou dans le bac à couches.</li>
+            </ul>
+          </article>
+
+          <article class="room r-repas">
+            <h4 class="gl gl-disc">Espace repas</h4>
+            <p class="muted">Un matériel adapté à chaque âge :</p>
+            <ul class="ticks">
+              <li><strong>Moins de 9 mois</strong> (ne tient pas encore assis) : transat, 5 points de sécurité.</li>
+              <li><strong>9 à 18 mois</strong> : chaise haute 5 points de sécurité, posée au sol.</li>
+              <li><strong>18 mois à 3 ans</strong> (marche) : table et chaise adaptées.</li>
+              <li><strong>Bébé</strong> : biberon dans les bras.</li>
+            </ul>
+          </article>
+
+          <article class="room r-dortoir">
+            <h4 class="gl gl-quarter">Dortoir</h4>
+            <ul class="ticks">
+              <li>Lit à barreaux pour les plus petits ; lit couchette à partir de 4 mois.</li>
+              <li>Matelas ferme, drap-housse, <strong>rien d'autre dans le lit</strong>, gigoteuse de saison.</li>
+              <li>Surveillance <strong>toutes les 10 minutes</strong>.</li>
+              <li>Chambre entre <strong>18 °C et 22 °C</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="room r-sorties">
+            <h4 class="gl gl-leaf">Sorties</h4>
+            <ul class="ticks">
+              <li><strong>Poussette triple place</strong> : 0 à 6 mois.</li>
+              <li><strong>Poussette 2 places</strong> : 6 mois à 3 ans.</li>
+              <li>Protège-pluie fourni.</li>
+              <li>Autorisation de sortie signée par les parents.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. ÉVEIL, ACTIVITÉS, SORTIES, PARTENAIRES ============ -->
+    <section class="section" id="eveil" aria-labelledby="titre-eveil">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="titre-eveil">Jouets et activités d'éveil</h2>
+          <p>Jouer, c'est la façon qu'a l'enfant de grandir.</p>
+        </header>
+
+        <div class="split reveal">
+          <div class="eveil-list">
+            <article>
+              <h3 class="gl gl-disc">Jeux &amp; imagination</h3>
+              <p>Dînette, poupées, jeux d'imitation, déguisements et jeux symboliques.</p>
+            </article>
+            <article>
+              <h3 class="gl gl-leaf">Créativité &amp; manipulation</h3>
+              <p>Peinture, dessin, pâte à modeler, cuisine et transvasements.</p>
+            </article>
+            <article>
+              <h3 class="gl gl-block">Éveil sensoriel &amp; moteur</h3>
+              <p>Hochets, encastrements, puzzles, parcours et tapis de motricité.</p>
+            </article>
+            <article>
+              <h3 class="gl gl-arch">Culture &amp; sorties</h3>
+              <p>Histoires, comptines, parcs, Relais Petite Enfance et médiathèque.</p>
+            </article>
           </div>
+          <figure class="side-photo photo-arch">
+            <img src="assets/images/eveil-activites.jpg" alt="Une petite fille explore des cubes en bois colorés et des anneaux dans un bac sensoriel" loading="lazy" width="440" height="430">
+          </figure>
+        </div>
+
+        <h3 class="subtitle">Les quatre grandes familles de jeux</h3>
+        <dl class="families reveal">
+          <div><dt>Jeux sensoriels</dt><dd>développent les 5 sens.</dd></div>
+          <div><dt>Jeux de motricité</dt><dd>développent les gestes, le déplacement et la coordination du corps.</dd></div>
+          <div><dt>Jeux symboliques</dt><dd>favorisent l'imitation de rôles.</dd></div>
+          <div><dt>Jeux de règles</dt><dd>jeux de société.</dd></div>
+        </dl>
+
+        <h3 class="subtitle">Activités et jouets par tranche d'âge</h3>
+        <ol class="toise" data-toise>
+          <li class="tl-item">
+            <h4>0 – 3 mois</h4>
+            <div>
+              <p class="tl-dev">L'enfant découvre l'environnement avec ses sens.</p>
+              <p>Mobiles, hochets, doudou, coussin sensoriel.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <h4>3 – 6 mois</h4>
+            <div>
+              <p class="tl-dev">L'enfant porte tout à sa bouche.</p>
+              <p>Jouets à mordiller, tapis d'éveil.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <h4>6 – 9 mois</h4>
+            <div>
+              <p class="tl-dev">L'enfant commence à se déplacer à quatre pattes.</p>
+              <p>Jeux de cache-cache, balle sensorielle, jeux de recherche (cubes gigognes).</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <h4>9 – 12 mois</h4>
+            <div>
+              <p class="tl-dev">L'enfant se met debout ; acquisition de la pince pouce-index.</p>
+              <p>Chariots de marche, pyramide d'anneaux, jouets à tirer ou à pousser (voiture, téléphone), pinces de motricité fine, bacs sensoriels.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <h4>12 – 18 mois</h4>
+            <div>
+              <p class="tl-dev">L'enfant commence à marcher, reconnaît son visage dans le miroir et développe sa motricité fine.</p>
+              <p>Encastrement (seau de formes), empilement (cubes), pâte à modeler (pâte à sel), puzzles simples, bacs sensoriels.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <h4>18 – 24 mois</h4>
+            <div>
+              <p class="tl-dev">L'enfant gagne en coordination et en autonomie.</p>
+              <p>Parcours de motricité (cabane avec tunnel, piscine à balles, jeux à l'extérieur), habiller / déshabiller, transvasement (bacs de différentes matières), construction (Lego), dînette.</p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <h4>24 – 36 mois</h4>
+            <div>
+              <p class="tl-dev">L'enfant imite, imagine et s'affirme.</p>
+              <p>Jeux d'imitation (poupée : douche, repas, nettoyage…), ménage (aspirateur, balai), déguisements, jeux de motricité à l'extérieur (sauter…), puzzles simples.</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="rows reveal">
+          <article class="row-item">
+            <h3>Livres &amp; histoires</h3>
+            <p>Chaque jour, un moment pour raconter une histoire avant de dormir, pour développer le langage et l'imagination.</p>
+          </article>
+          <article class="row-item">
+            <h3>Comptines &amp; chansons</h3>
+            <p>Toujours une séance de motricité et de comptines pour danser, écouter et chanter : motricité globale et langage.</p>
+          </article>
+          <article class="row-item">
+            <h3>Activités manuelles</h3>
+            <div>
+              <p>Au moins une par semaine, selon le planning : bac sensoriel, cuisine et gâteaux, sable magique, dessin, peinture, gommettes, enfilage de pâtes sur un fil.</p>
+              <p class="muted">Pour favoriser la concentration, la motricité fine, la créativité et l'imagination.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subtitle">Sorties</h3>
+        <div class="split reverse reveal">
+          <figure class="side-photo photo-leaf">
+            <img src="assets/images/sorties-promenade.jpg" alt="Une adulte tient la main d'un enfant lors d'une promenade en automne" loading="lazy" width="440" height="461">
+          </figure>
+          <div>
+            <ul class="ticks big">
+              <li><strong>Parc, aire de jeux ou promenade</strong>, de préférence chaque jour, selon la météo et l'état de santé des enfants.</li>
+              <li><strong>Relais Petite Enfance (RPE)</strong> : chaque jeudi matin.</li>
+              <li><strong>Médiathèque d'Antony</strong> : chaque 1<sup>er</sup> mardi du mois.</li>
+              <li>Une <strong>autorisation de sortie</strong> est signée par les parents.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="subtitle">Mes partenaires professionnels</h3>
+        <p class="muted">En lien avec les acteurs de la petite enfance et les services de proximité :</p>
+        <ul class="pills">
+          <li>PMI et ses professionnels</li>
+          <li>Puéricultrice</li>
+          <li>Relais Petite Enfance (RPE)</li>
+          <li>Service des modes d'accueil</li>
+          <li>Médiathèque d'Antony</li>
+          <li>Médecin ou pédiatre de chaque enfant</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 4. BIEN-ÊTRE : SÉCURITÉ AFFECTIVE & PÉDAGOGIES ============ -->
+    <section class="section section-alt" id="bien-etre" aria-labelledby="titre-bien-etre">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="titre-bien-etre">Sécurité affective &amp; développement émotionnel</h2>
+          <p>Un lien d'attachement rassurant, base de tout le reste.</p>
+        </header>
+
+        <div class="duo reveal">
+          <article class="duo-card duo-a">
+            <h3>Le lien d'attachement sécurisant</h3>
+            <ul class="ticks">
+              <li><strong>Socle affectif</strong> : base indispensable pour explorer et grandir sereinement.</li>
+              <li><strong>Émotions</strong> : reconnaître, exprimer et apprendre progressivement à les réguler avec bienveillance.</li>
+              <li><strong>Estime de soi</strong> : construire une image positive et développer sa confiance.</li>
+              <li><strong>Socialisation</strong> : nouer des relations sereines avec les autres enfants.</li>
+            </ul>
+          </article>
+          <article class="duo-card duo-b">
+            <h3>Mon rôle d'accompagnement</h3>
+            <ul class="ticks">
+              <li><strong>Disponibilité</strong> : présence attentive, stable et écoute bienveillante.</li>
+              <li><strong>Accueil</strong> : recevoir chaque émotion avec calme et sans jugement.</li>
+              <li><strong>Verbalisation</strong> : mettre des mots simples sur ce que vit l'enfant.</li>
+              <li><strong>Co-régulation</strong> : aider l'enfant à retrouver son calme en douceur, en réagissant calmement et en l'aidant à trouver des solutions.</li>
+            </ul>
+          </article>
+        </div>
+
+        <h3 class="subtitle">Répondre aux besoins fondamentaux de l'enfant</h3>
+        <ol class="stairs" data-stairs>
+          <li><b>Besoins physiologiques</b><span>dormir, hygiène, manger…</span></li>
+          <li><b>Besoin de sécurité</b><span>environnement adapté, sécurisé et rassurant.</span></li>
+          <li><b>Besoin d'appartenance</b><span>lien affectif, chaleur relationnelle.</span></li>
+          <li><b>Estime de soi</b><span>autonomie, valorisation, encouragement, éviter la mise en échec.</span></li>
+          <li><b>Accomplissement de soi</b><span>espace de jeu libre pour explorer, créer et révéler son plein potentiel.</span></li>
+        </ol>
+
+        <h3 class="subtitle">Mes valeurs et inspirations pédagogiques</h3>
+        <p class="muted">La pédagogie, c'est la manière d'accompagner l'enfant dans son développement et ses apprentissages, en respectant son rythme et ses besoins.</p>
+        <div class="pedago reveal">
+          <article class="arch-card arch-sage">
+            <span class="tag">Autonomie</span>
+            <h4>Montessori</h4>
+            <p>Proposer un environnement et des activités adaptés à l'âge, laisser l'enfant faire par lui-même, l'encourager et valoriser chaque réussite.</p>
+          </article>
+          <article class="arch-card arch-butter">
+            <span class="tag">Motricité libre</span>
+            <h4>Emmi Pikler</h4>
+            <p>Respecter le développement moteur de chaque enfant : ne pas forcer les mouvements, le laisser découvrir son corps librement et se mouvoir seul, à son rythme.</p>
+          </article>
+          <article class="arch-card arch-blush">
+            <span class="tag">Créativité</span>
+            <h4>Reggio Emilia</h4>
+            <p>Apprendre par l'exploration artistique, à travers des matières naturelles et sensorielles (peinture, matières naturelles…).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. VIGILANCE AU QUOTIDIEN ============ -->
+    <section class="section" id="vigilance" aria-labelledby="titre-vigilance">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="titre-vigilance">Vigilance au quotidien</h2>
+          <p>Sécurité, hygiène, santé, alimentation et sommeil.</p>
+        </header>
+
+        <div class="acc-bar">
+          <button class="btn btn-quiet" type="button" data-acc-toggle aria-pressed="false" hidden>Tout déplier</button>
+        </div>
+        <div class="acc-grid reveal">
+          <details class="acc" open>
+            <summary><h3 class="gl gl-half">Sécurité physique du logement</h3><span class="chev" aria-hidden="true"></span></summary>
+            <div class="acc-body">
+              <ul class="ticks">
+                <li>Produits d'hygiène, de ménage, médicaments et produits de beauté en hauteur et fermés.</li>
+                <li>Portes et fenêtres fermées ; armoires et tiroirs verrouillés.</li>
+                <li>Protection des coins, protège-portes anti-pince-doigts.</li>
+                <li>Prises et fils protégés.</li>
+                <li>Objets dangereux en hauteur (couteaux, ciseaux, épingles…).</li>
+                <li>Sol nettoyé chaque jour, sans objet qui traîne.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary><h3 class="gl gl-disc">Hygiène</h3><span class="chev" aria-hidden="true"></span></summary>
+            <div class="acc-body">
+              <ul class="ticks">
+                <li><strong>Lavage des mains</strong> de l'assistante maternelle : avant et après le change, les repas, la sortie, la préparation des biberons et le passage aux toilettes.</li>
+                <li><strong>Pour les enfants</strong> : avant de manger, après les toilettes, au retour de l'extérieur et durant la journée. Moins de 18 mois : serviette, eau et savon. Plus de 18 mois : à la salle de bain.</li>
+                <li>Serviettes de change et de repas changées <strong>chaque jour</strong>.</li>
+                <li>Drap-housse lavé <strong>chaque semaine</strong> ; gigoteuse portée par les parents, lavée chaque week-end.</li>
+                <li>Matériel et espace d'accueil nettoyés, aérés et organisés chaque jour avant l'accueil.</li>
+                <li>Jouets nettoyés selon les besoins, grand ménage chaque mois.</li>
+                <li>Chaque enfant a son compartiment (vêtements, couches, produits).</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary><h3 class="gl gl-block">Santé &amp; traçabilité</h3><span class="chev" aria-hidden="true"></span></summary>
+            <div class="acc-body">
+              <ul class="ticks">
+                <li><strong>Traçabilité</strong> : date d'ouverture, nom et prénom de l'enfant sur les boîtes de lait, l'eau, les médicaments, le lait congelé et les boîtes de repas.</li>
+                <li><strong>Documents requis</strong> : autorisation d'administration de médicaments, ordonnance et copie des vaccinations.</li>
+                <li><strong>Chaîne du froid</strong> (lait maternel et repas emportés) : 4 h à température ambiante, 48 h au réfrigérateur, 4 mois au congélateur.</li>
+                <li>Panier isotherme en après-midi.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="acc">
+            <summary><h3 class="gl gl-quarter">Sommeil sécurisé</h3><span class="chev" aria-hidden="true"></span></summary>
+            <div class="acc-body">
+              <ul class="ticks">
+                <li>Chambre entre <strong>18 °C et 22 °C</strong>.</li>
+                <li><strong>Matelas ferme</strong>, drap-housse, aucun objet dans le lit.</li>
+                <li><strong>Gigoteuse</strong> de saison.</li>
+                <li>Surveillance régulière : contrôle <strong>toutes les 10 minutes</strong>.</li>
+                <li>Sieste selon le rythme de chaque enfant.</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <h3 class="subtitle">Alimentation adaptée à l'âge</h3>
+        <p class="muted">Un repas équilibré selon l'âge : apport énergétique, texture, quantité et qualité.</p>
+        <div class="food-grid reveal">
+          <article class="food food-1">
+            <h4>4 – 6 mois</h4>
+            <p class="food-tex">Mixé lisse</p>
+            <p>Sans sel, sans sucre, sans épices, <strong>pas de miel</strong>. Légumes cuits, fruits cuits, féculents, protéines, puis produits laitiers.</p>
+          </article>
+          <article class="food food-2">
+            <h4>6 mois – 1 an</h4>
+            <p class="food-tex">Mixé lisse / écrasé haché</p>
+            <p>Selon le rythme de l'enfant. Introduction d'une cuillère d'huile d'olive. Repas équilibré.</p>
+          </article>
+          <article class="food food-3">
+            <h4>1 an – 18 mois</h4>
+            <p class="food-tex">Petits morceaux moulinés</p>
+            <p>À partir de 18 mois, selon le rythme, l'enfant peut commencer à partager les repas de la famille.</p>
+          </article>
+          <article class="food food-milk">
+            <h4>Le biberon</h4>
+            <p class="food-tex">Doses conseillées</p>
+            <p><strong>0 – 6 mois</strong> : lait 1<sup>er</sup> âge<br><strong>6 – 12 mois</strong> : lait 2<sup>e</sup> âge<br><strong>À 12 mois</strong> : lait de croissance</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. JOURNÉE TYPE ============ -->
+    <section class="section section-alt day-section" id="journee" aria-labelledby="titre-journee" data-moment="matin">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="titre-journee">Le rythme d'une journée type</h2>
+          <p>Des repères réguliers, adaptés au rythme de chaque enfant.</p>
+        </header>
+
+        <div class="day-wrap reveal" data-day>
+          <div class="window" aria-hidden="true">
+            <span class="sky"></span>
+            <span class="sun"></span>
+            <span class="cloud"></span>
+            <span class="hill hill-back"></span>
+            <span class="hill hill-front"></span>
+            <span class="bar bar-v"></span>
+            <span class="bar bar-h"></span>
+          </div>
+
+          <div class="day-body">
+            <div class="tabs" role="tablist" aria-label="Moments de la journée">
+              <button class="tab" role="tab" type="button" id="tab-matin" data-moment="matin" aria-controls="panel-matin" aria-selected="true">Matin</button>
+              <button class="tab" role="tab" type="button" id="tab-midi" data-moment="midi" aria-controls="panel-midi" aria-selected="false" tabindex="-1">Midi</button>
+              <button class="tab" role="tab" type="button" id="tab-apres-midi" data-moment="apres-midi" aria-controls="panel-apres-midi" aria-selected="false" tabindex="-1">Après-midi</button>
+              <button class="tab" role="tab" type="button" id="tab-fin" data-moment="fin" aria-controls="panel-fin" aria-selected="false" tabindex="-1">Fin de journée</button>
+            </div>
+
+            <div class="panel" role="tabpanel" id="panel-matin" aria-labelledby="tab-matin" tabindex="0">
+              <h3>Matin</h3>
+              <ul class="moments">
+                <li>Accueil et transmission</li>
+                <li>Comptine du matin</li>
+                <li>Jeu libre</li>
+                <li>Sortie, promenade ou activité manuelle</li>
+              </ul>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-midi" aria-labelledby="tab-midi" tabindex="0">
+              <h3>Midi</h3>
+              <ul class="moments">
+                <li>Repas convivial</li>
+                <li>Change et soins d'hygiène</li>
+                <li>Temps calme</li>
+              </ul>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-apres-midi" aria-labelledby="tab-apres-midi" tabindex="0">
+              <h3>Après-midi</h3>
+              <ul class="moments">
+                <li>Lecture d'une histoire</li>
+                <li>Sieste, selon le rythme</li>
+                <li>Réveil en douceur</li>
+              </ul>
+            </div>
+            <div class="panel" role="tabpanel" id="panel-fin" aria-labelledby="tab-fin" tabindex="0">
+              <h3>Fin de journée</h3>
+              <ul class="moments">
+                <li>Goûter équilibré</li>
+                <li>Jeux libres ou calmes</li>
+                <li>Transmission du soir</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. FAMILIARISATION ============ -->
+    <section class="section" id="familiarisation" aria-labelledby="titre-familiarisation">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 id="titre-familiarisation">Une période de familiarisation en douceur</h2>
+          <p><strong>2 semaines</strong> d'adaptation progressive avec la présence rassurante des parents.</p>
+        </header>
+
+        <ol class="phases reveal">
+          <li class="phase" style="--sep: 0">
+            <div class="sep" aria-hidden="true"><i class="d-parent"></i><i class="d-child"></i></div>
+            <h3>Semaine 1</h3>
+            <dl>
+              <dt>Organisation</dt>
+              <dd>Rencontres avec le parent, découverte des lieux et des jeux.</dd>
+              <dt>Objectif pour l'enfant</dt>
+              <dd>Découvrir le nouvel environnement en confiance, sans séparation.</dd>
+            </dl>
+          </li>
+          <li class="phase" style="--sep: 1">
+            <div class="sep" aria-hidden="true"><i class="d-parent"></i><i class="d-child"></i></div>
+            <h3>Début semaine 2</h3>
+            <dl>
+              <dt>Organisation</dt>
+              <dd>Jeux, repas et premiers temps de séparation progressive.</dd>
+              <dt>Objectif pour l'enfant</dt>
+              <dd>Prendre ses repères et s'habituer doucement à la séparation.</dd>
+            </dl>
+          </li>
+          <li class="phase" style="--sep: 2">
+            <div class="sep" aria-hidden="true"><i class="d-parent"></i><i class="d-child"></i></div>
+            <h3>Fin semaine 2</h3>
+            <dl>
+              <dt>Organisation</dt>
+              <dd>Temps d'accueil sans le parent et premières siestes, selon le rythme de l'enfant.</dd>
+              <dt>Objectif pour l'enfant</dt>
+              <dd>Renforcer les repères et favoriser un sentiment de sécurité.</dd>
+            </dl>
+          </li>
+        </ol>
+
+        <aside class="note note-warm reveal">
+          <h3>Pourquoi cette progressivité ?</h3>
+          <p>Le cerveau de l'enfant a besoin de vivre au moins <strong>trois fois</strong> la même organisation (lieux, jeux, personnes) pour anticiper et construire sa sécurité affective. Les rencontres sont donc rapprochées, dans les mêmes conditions d'accueil.</p>
         </aside>
       </div>
     </section>
 
-    <!-- 02. SECURITE AFFECTIVE & PEDAGOGIES -->
-    <section class="section section-alt" id="pedagogie" aria-labelledby="pedagogie-title">
+    <!-- ============ 8. LIEN AVEC LES PARENTS ============ -->
+    <section class="section section-alt" id="parents" aria-labelledby="titre-parents">
       <div class="container">
-        <div class="section-header">
-          <p class="section-tag">02. Sécurité affective &amp; Pédagogies</p>
-          <h2 id="pedagogie-title">Développement émotionnel &amp; valeurs éducatives</h2>
-          <p class="section-intro">
-            Mon rôle est de répondre aux besoins fondamentaux de l’enfant — physiologiques, de sécurité, d’appartenance, d’estime de soi et d’accomplissement — pour qu’il explore le monde sereinement.
-          </p>
-        </div>
+        <header class="section-head reveal">
+          <h2 id="titre-parents">Lien avec les parents &amp; cadre administratif</h2>
+          <p>Communication, souvenirs et documents à préparer.</p>
+        </header>
 
-        <div class="split-grid">
-          <div class="card card-tall">
-            <h3>Le lien d’attachement sécurisant</h3>
-            <p class="muted">
-              Chez le jeune enfant, la sphère émotionnelle prime sur la logique. Construire un lien d’attachement fiable est la base de tout apprentissage.
-            </p>
-            <dl class="pillars-list">
-              <div>
-                <dt>Socle affectif</dt>
-                <dd>Une base indispensable pour explorer l’environnement et grandir sereinement.</dd>
-              </div>
-              <div>
-                <dt>Régulation des émotions</dt>
-                <dd>Aider l’enfant à reconnaître, exprimer et apprivoiser ses émotions avec bienveillance.</dd>
-              </div>
-              <div>
-                <dt>Estime de soi</dt>
-                <dd>Valoriser chaque effort, encourager sans mettre en échec pour bâtir une image positive.</dd>
-              </div>
-              <div>
-                <dt>Socialisation</dt>
-                <dd>Nouer des relations apaisées avec les autres enfants dans un petit groupe de 2 accueillis.</dd>
-              </div>
-            </dl>
-          </div>
-
-          <div class="card card-tall">
-            <h3>Le rôle de l’adulte au quotidien</h3>
-            <p class="muted">
-              Être un repère stable, chaleureux et rassurant face aux joies comme aux frustrations du quotidien.
-            </p>
-            <ul class="feature-steps">
-              <li>
-                <strong>Disponibilité</strong>
-                <span>Présence attentive, calme et à hauteur d’enfant.</span>
-              </li>
-              <li>
-                <strong>Accueil sans jugement</strong>
-                <span>Recevoir chaque émotion (pleurs, colère, peur, joie) avec respect.</span>
-              </li>
-              <li>
-                <strong>Verbalisation</strong>
-                <span>Mettre des mots simples et justes sur ce que vit et ressent l’enfant.</span>
-              </li>
-              <li>
-                <strong>Co-régulation</strong>
-                <span>Réagir calmement, expliquer la situation et chercher ensemble des solutions apaisantes.</span>
-              </li>
+        <div class="parents-grid reveal">
+          <article class="bubble">
+            <h3>Transmissions quotidiennes</h3>
+            <ul class="ticks">
+              <li><strong>Échanges oraux</strong> le matin et le soir, 10 minutes maximum : déroulé de la journée, change, repas, sommeil, état de santé, sécurité…</li>
+              <li><strong>Tableau de transmission</strong> et <strong>cahier / groupe de liaison</strong> en complément.</li>
+              <li>Quelques <strong>photos par message</strong> si nécessaire pour rassurer.</li>
             </ul>
-          </div>
+          </article>
+
+          <article class="keepsake">
+            <h3>Droit à l'image &amp; livre de voyage</h3>
+            <ul class="ticks">
+              <li>Une <strong>autorisation de prise de photo</strong> est demandée aux parents.</li>
+              <li>Le <strong>livre de voyage</strong> rassemble les photos de l'enfant et les dessins souvenirs.</li>
+              <li>Il est <strong>remis aux parents en fin de contrat</strong>.</li>
+            </ul>
+          </article>
         </div>
 
-        <h3 class="subsection-title">Trois inspirations pédagogiques complémentaires</h3>
-        <div class="cards-grid cards-3">
-          <article class="card pedagogy-card">
-            <span class="pedagogy-label">Autonomie</span>
-            <h4>Maria Montessori</h4>
-            <p>
-              Proposer un environnement et des activités adaptés à l’âge et au rythme de l’enfant, le laisser faire par lui-même, l’encourager et féliciter ses réussites.
-            </p>
-          </article>
-
-          <article class="card pedagogy-card">
-            <span class="pedagogy-label">Motricité libre</span>
-            <h4>Emmi Pikler</h4>
-            <p>
-              Respecter le développement moteur naturel de l’enfant : ne jamais forcer une posture, le laisser découvrir son corps librement sur un grand tapis sécurisé.
-            </p>
-          </article>
-
-          <article class="card pedagogy-card">
-            <span class="pedagogy-label">Créativité</span>
-            <h4>Reggio Emilia</h4>
-            <p>
-              Apprendre par l’exploration sensorielle et artistique : peinture, matières naturelles, découvertes tactiles et expression libre de l’imagination.
-            </p>
-          </article>
+        <h3 class="subtitle">Documents à préparer</h3>
+        <div class="check-wrap reveal">
+          <ul class="checklist">
+            <li><label class="check"><input type="checkbox"><span class="box" aria-hidden="true"></span><span class="check-text">Contrat signé par les deux parents</span></label></li>
+            <li><label class="check"><input type="checkbox"><span class="box" aria-hidden="true"></span><span class="check-text">Autorisations : sortie, médicaments, urgence, prise de photo</span></label></li>
+            <li><label class="check"><input type="checkbox"><span class="box" aria-hidden="true"></span><span class="check-text">Copie des vaccinations (carnet de vaccination)</span></label></li>
+            <li><label class="check"><input type="checkbox"><span class="box" aria-hidden="true"></span><span class="check-text">Ordonnance de médicament, le cas échéant</span></label></li>
+            <li><label class="check"><input type="checkbox"><span class="box" aria-hidden="true"></span><span class="check-text">Livret de familiarisation</span></label></li>
+            <li><label class="check"><input type="checkbox"><span class="box" aria-hidden="true"></span><span class="check-text">Livret d'accueil (à imprimer)</span></label></li>
+          </ul>
+          <p class="check-progress" aria-live="polite" hidden><span data-check-count>0</span> sur 6 documents prêts</p>
         </div>
       </div>
     </section>
 
-    <!-- 03. ESPACES D'ACCUEIL & APERCU VISUEL -->
-    <section class="section" id="espaces" aria-labelledby="espaces-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-tag">03. Espaces d’accueil</p>
-          <h2 id="espaces-title">Des espaces pensés pour chaque moment de la journée</h2>
-          <p class="section-intro">
-            Chaque zone de la maison a une fonction claire et sécurisée afin que l’enfant se repère facilement. Cliquez sur une photo pour l’agrandir.
-          </p>
-        </div>
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="titre-contact">
+      <div class="container contact-inner">
+        <h2 id="titre-contact">Je suis ravie d'accueillir votre enfant !</h2>
+        <p>N'hésitez pas à me contacter pour une première rencontre.</p>
 
-        <div class="gallery-grid">
-          <figure class="photo-card">
-            <button type="button" class="photo-trigger js-lightbox" data-src="assets/images/espace-jeux.jpg" data-caption="Espace de jeux : tapis de motricité, coin lecture, dînette et jouets accessibles.">
-              <img src="assets/images/espace-jeux.jpg" alt="Espace de jeux avec tapis de motricité, coin lecture et jouets accessibles" loading="lazy">
-            </button>
-            <figcaption>
-              <h3>Espace de jeux &amp; motricité</h3>
-              <p>Grand tapis bébé sécurisé, armoire à hauteur d’enfant (livres, poupées, peluches), dînette, coin calme avec coussins et table d’activités manuelles.</p>
-            </figcaption>
-          </figure>
+        <address class="contact-card">
+          <strong>Zaineb Herbag</strong> – Assistante maternelle agréée<br>
+          4, parvis du Breuil, 92160 Antony<br>
+          <!-- À COMPLÉTER : remplacer les deux lignes ci-dessous par le vrai numéro et la vraie adresse e-mail,
+               puis transformer en liens : <a href="tel:+33XXXXXXXXX"> et <a href="mailto:adresse@exemple.fr"> -->
+          Téléphone : <span class="todo">à compléter</span><br>
+          E-mail : <span class="todo">à compléter</span>
+        </address>
 
-          <figure class="photo-card">
-            <button type="button" class="photo-trigger js-lightbox" data-src="assets/images/espace-change.jpg" data-caption="Espace de change : tapis à langer sécurisé et paniers individuels pour chaque enfant.">
-              <img src="assets/images/espace-change.jpg" alt="Espace de change avec tapis à langer sécurisé et rangements individuels" loading="lazy">
-            </button>
-            <figcaption>
-              <h3>Espace de change</h3>
-              <p>Tapis à langer sécurisé avec panier dédié : chaque enfant dispose de ses propres serviettes, couches et produits de soin séparés.</p>
-            </figcaption>
-          </figure>
-
-          <figure class="photo-card">
-            <button type="button" class="photo-trigger js-lightbox" data-src="assets/images/dortoir.jpg" data-caption="Dortoir : lits adaptés, gigoteuses de saison et température entre 18 et 22 °C.">
-              <img src="assets/images/dortoir.jpg" alt="Dortoir calme équipé de lits adaptés pour les enfants" loading="lazy">
-            </button>
-            <figcaption>
-              <h3>Dortoir apaisant</h3>
-              <p>Lit à barreaux pour les plus petits (&lt; 6 mois) et lit couchette Wesco pour les plus grands, dans une chambre maintenue entre 18 °C et 22 °C.</p>
-            </figcaption>
-          </figure>
-        </div>
-
-        <div class="cards-grid cards-3 spaces-extra">
-          <article class="card">
-            <h3>Espace d’accueil</h3>
-            <ul class="clean-list">
-              <li>Porte-manteaux individuels à hauteur des enfants.</li>
-              <li>Petit tabouret pour retirer ses chaussures facilement.</li>
-              <li>Range-chaussures dédié dès l’entrée.</li>
-              <li>Coin calme prévu pour les transmissions matin et soir.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Espace repas adapté</h3>
-            <ul class="clean-list">
-              <li><strong>Moins de 9 mois :</strong> transat avec harnais 5 points, biberon donné dans les bras.</li>
-              <li><strong>9 à 18 mois :</strong> chaise repas posée au sol avec harnais 5 points.</li>
-              <li><strong>18 mois à 3 ans :</strong> petite table (35–37 cm) et chaises adaptées (18–22 cm).</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Sorties &amp; déplacements</h3>
-            <ul class="clean-list">
-              <li><strong>Poussette triple place :</strong> adaptée dès 0–6 mois.</li>
-              <li><strong>Poussette double :</strong> de 6 mois à 3 ans.</li>
-              <li>Protège-pluie et équipements de sécurité pour les promenades par tous temps.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 04. VIGILANCE AU QUOTIDIEN -->
-    <section class="section section-alt" id="vigilance" aria-labelledby="vigilance-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-tag">04. Vigilance au quotidien</p>
-          <h2 id="vigilance-title">Sécurité, hygiène, alimentation &amp; sommeil</h2>
-          <p class="section-intro">
-            Des protocoles rigoureux et vérifiés chaque jour pour préserver la santé et la sécurité des tout-petits.
-          </p>
-        </div>
-
-        <div class="cards-grid cards-2">
-          <article class="card">
-            <h3>Sécurité physique du logement</h3>
-            <ul class="clean-list">
-              <li>Produits d’hygiène, de ménage, médicaments et beauté rangés en hauteur et sous clé.</li>
-              <li>Verrouillage sécurisé des fenêtres, portes, armoires et tiroirs.</li>
-              <li>Protections de coins de table, bloque-portes anti-pincement, cache-prises et dissimulation des fils.</li>
-              <li>Objets dangereux (couteaux, ciseaux, épingles) strictement hors de portée.</li>
-              <li>Nettoyage quotidien des sols pour éviter tout petit objet au sol.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Hygiène &amp; entretien</h3>
-            <ul class="clean-list">
-              <li>Lavage des mains systématique (adulte &amp; enfants) avant/après change, repas, toilettes et sorties.</li>
-              <li>Moins de 18 mois : lavage des mains à l’eau et au savon avec serviette après le repas ; plus de 18 mois à la salle de bain.</li>
-              <li>Serviettes de change et de repas changées chaque jour ; drap-housse lavé chaque semaine ; gigoteuse lavée chaque week-end.</li>
-              <li>Locaux aérés et nettoyés chaque matin ; jouets désinfectés au fil de la journée et grand ménage mensuel.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Santé, traçabilité &amp; chaîne du froid</h3>
-            <ul class="clean-list">
-              <li><strong>Traçabilité stricte :</strong> nom, prénom et date d’ouverture sur les boîtes de lait, bouteilles d’eau, médicaments, lait congelé et repas.</li>
-              <li><strong>Dossier médical :</strong> ordonnance en cours, autorisation d’administration de médicaments et copie des vaccinations.</li>
-              <li><strong>Lait maternel &amp; repas :</strong> respect de la chaîne du froid (4 h à température ambiante, 48 h au réfrigérateur, 4 mois au congélateur) et sac isotherme l’après-midi.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Alimentation &amp; sommeil sécurisé</h3>
-            <ul class="clean-list">
-              <li><strong>4–6 mois :</strong> mixé lisse sans sel, sucre, épices ni miel ; lait 1er âge (0–6 mois).</li>
-              <li><strong>6–12 mois :</strong> mixé lisse à écrasé haché + 1 c. d’huile d’olive ; lait 2e âge.</li>
-              <li><strong>12–18 mois :</strong> petits morceaux moulinés, lait de croissance ; dès 18 mois, repas proches du rythme familial.</li>
-              <li><strong>Sommeil sûr :</strong> matelas ferme, drap-housse ajusté, lit vide, gigoteuse adaptée à la saison, chambre à <strong>18–22 °C</strong> et <strong>contrôle visuel toutes les 10 minutes</strong>.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 05. JOURNEE TYPE, ACTIVITES & PARTENAIRES -->
-    <section class="section" id="journee" aria-labelledby="journee-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-tag">05. Rythme &amp; Éveil</p>
-          <h2 id="journee-title">La journée type, les activités &amp; nos sorties</h2>
-          <p class="section-intro">
-            Des repères réguliers qui rassurent l’enfant tout en respectant ses besoins de sommeil, de jeu et de découverte.
-          </p>
-        </div>
-
-        <div class="timeline" aria-label="Déroulé d'une journée type">
-          <div class="timeline-item">
-            <span class="timeline-badge">Matin</span>
-            <h3>Accueil &amp; éveil doux</h3>
-            <p>Accueil individualisé et transmissions avec les parents, petite comptine du matin, jeux libres et sortie (parc, RPE, médiathèque) ou activité manuelle.</p>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-badge">Midi</span>
-            <h3>Repas &amp; soins</h3>
-            <p>Repas convivial adapté à l’âge, lavage des mains, change, soins d’hygiène et retour progressif au calme.</p>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-badge">Après-midi</span>
-            <h3>Histoire &amp; sieste</h3>
-            <p>Lecture d’une histoire avant le coucher pour nourrir le langage et l’imaginaire, puis sieste respectant le rythme de chacun et réveil en douceur.</p>
-          </div>
-          <div class="timeline-item">
-            <span class="timeline-badge">Fin de journée</span>
-            <h3>Goûter &amp; retrouvailles</h3>
-            <p>Goûter équilibré, jeux libres ou calmes en attendant les parents, et transmission orale du soir.</p>
-          </div>
-        </div>
-
-        <div class="activities-header">
-          <div>
-            <h3>Jeux et activités proposés selon l’âge</h3>
-            <p class="muted">
-              Jeux sensoriels (5 sens), moteurs (coordination), symboliques (imitation) et premiers jeux de règles.
-              Chaque semaine inclut une activité manuelle (peinture, dessin, gommettes, pâte à modeler/sel, sable magique, cuisine, enfilage).
-            </p>
-          </div>
-          <img src="assets/images/eveil-activites.png" alt="Illustration d'activités d'éveil et de motricité" class="activities-thumb" loading="lazy">
-        </div>
-
-        <div class="age-tabs" role="tablist" aria-label="Activités par tranche d'âge">
-          <button class="age-tab is-active" role="tab" aria-selected="true" aria-controls="panel-0-3" id="tab-0-3" type="button">0–3 mois</button>
-          <button class="age-tab" role="tab" aria-selected="false" aria-controls="panel-3-6" id="tab-3-6" type="button">3–6 mois</button>
-          <button class="age-tab" role="tab" aria-selected="false" aria-controls="panel-6-9" id="tab-6-9" type="button">6–9 mois</button>
-          <button class="age-tab" role="tab" aria-selected="false" aria-controls="panel-9-12" id="tab-9-12" type="button">9–12 mois</button>
-          <button class="age-tab" role="tab" aria-selected="false" aria-controls="panel-12-18" id="tab-12-18" type="button">12–18 mois</button>
-          <button class="age-tab" role="tab" aria-selected="false" aria-controls="panel-18-24" id="tab-18-24" type="button">18–24 mois</button>
-          <button class="age-tab" role="tab" aria-selected="false" aria-controls="panel-24-36" id="tab-24-36" type="button">24–36 mois</button>
-        </div>
-
-        <div class="age-panels">
-          <div class="age-panel is-active" role="tabpanel" id="panel-0-3" aria-labelledby="tab-0-3">
-            <h4>0 – 3 mois : Découverte sensorielle</h4>
-            <p>Mobiles visuels, hochets légers, doudou et coussins sensoriels pour éveiller en douceur la vue, l’ouïe et le toucher.</p>
-          </div>
-          <div class="age-panel" role="tabpanel" id="panel-3-6" aria-labelledby="tab-3-6" hidden>
-            <h4>3 – 6 mois : Exploration par la bouche &amp; le tapis</h4>
-            <p>Jouets à mordiller adaptés et tapis d’éveil sécurisé pour observer, attraper et découvrir son corps en toute liberté.</p>
-          </div>
-          <div class="age-panel" role="tabpanel" id="panel-6-9" aria-labelledby="tab-6-9" hidden>
-            <h4>6 – 9 mois : Premiers déplacements</h4>
-            <p>Jeux de cache-cache, balles sensorielles et cubes gigognes pour accompagner le quatre-pattes et la permanence de l’objet.</p>
-          </div>
-          <div class="age-panel" role="tabpanel" id="panel-9-12" aria-labelledby="tab-9-12" hidden>
-            <h4>9 – 12 mois : Station debout &amp; pince fine</h4>
-            <p>Chariots de marche, pyramides d’anneaux, jouets à tirer ou pousser, pinces de motricité fine et bacs sensoriels.</p>
-          </div>
-          <div class="age-panel" role="tabpanel" id="panel-12-18" aria-labelledby="tab-12-18" hidden>
-            <h4>12 – 18 mois : Marche &amp; coordination</h4>
-            <p>Encastrements (boîte à formes), cubes à empiler, pâte à modeler / pâte à sel, premiers puzzles et découverte du miroir.</p>
-          </div>
-          <div class="age-panel" role="tabpanel" id="panel-18-24" aria-labelledby="tab-18-24" hidden>
-            <h4>18 – 24 mois : Motricité &amp; imitation</h4>
-            <p>Parcours moteurs (cabane, tunnel, piscine à balles), transvasements sensoriels, jeux de construction, habillage et dînette.</p>
-          </div>
-          <div class="age-panel" role="tabpanel" id="panel-24-36" aria-labelledby="tab-24-36" hidden>
-            <h4>24 – 36 mois : Jeux symboliques &amp; autonomie</h4>
-            <p>Jeux d’imitation (soins aux poupées, petit ménage), déguisements, parcours sautés en extérieur et puzzles simples.</p>
-          </div>
-        </div>
-
-        <div class="split-grid partners-block">
-          <article class="card">
-            <h3>Sorties hebdomadaires &amp; culture</h3>
-            <ul class="clean-list">
-              <li><strong>Promenades quotidiennes :</strong> parc et aire de jeux selon la météo et la forme des enfants.</li>
-              <li><strong>Chaque jeudi matin :</strong> sortie au Relais Petite Enfance (RPE) pour la socialisation et les ateliers d’éveil.</li>
-              <li><strong>Chaque 1er mardi du mois :</strong> visite à la Médiathèque d’Antony pour l’éveil aux livres et aux histoires.</li>
-              <li>Sorties réalisées avec l’autorisation écrite des parents.</li>
-            </ul>
-          </article>
-
-          <article class="card">
-            <h3>Partenaires professionnels</h3>
-            <p class="muted">Un accueil inscrit dans le réseau local de la petite enfance :</p>
-            <div class="partners-tags">
-              <span>Service des modes d’accueil individuel (SMAI)</span>
-              <span>Puéricultrice référente</span>
-              <span>Relais Petite Enfance (RPE)</span>
-              <span>Service des modes d’accueil</span>
-              <span>Médiathèque d’Antony</span>
-              <span>Médecin / Pédiatre de l’enfant</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 06. FAMILIARISATION & LIEN PARENTS -->
-    <section class="section section-alt" id="parents" aria-labelledby="parents-title">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-tag">06. Familiarisation &amp; Partenariat</p>
-          <h2 id="parents-title">Une familiarisation douce &amp; un lien quotidien avec vous</h2>
-          <p class="section-intro">
-            Le cerveau du jeune enfant a besoin de répétition (au moins 3 fois dans les mêmes conditions) pour anticiper, prendre ses repères et se sentir en sécurité affective.
-          </p>
-        </div>
-
-        <h3 class="subsection-title">Période de familiarisation progressive (environ 2 semaines)</h3>
-        <div class="table-wrap">
-          <table class="adapt-table">
-            <thead>
-              <tr>
-                <th>Étape</th>
-                <th>Organisation</th>
-                <th>Objectif pour l’enfant</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Semaine 1</strong></td>
-                <td>Rencontres rapprochées avec la présence rassurante du parent, découverte des lieux et des jeux (sans séparation).</td>
-                <td>Découvrir le nouvel environnement en toute confiance et créer un premier lien.</td>
-              </tr>
-              <tr>
-                <td><strong>Début Semaine 2</strong></td>
-                <td>Temps de jeux, repas et premiers temps de séparation progressive et courte.</td>
-                <td>Prendre ses repères et apprivoiser doucement la séparation puis les retrouvailles.</td>
-              </tr>
-              <tr>
-                <td><strong>Fin Semaine 2</strong></td>
-                <td>Temps d’accueil sans le parent et premières siestes, ajustés au rythme de votre enfant.</td>
-                <td>Consolider les repères et installer un sentiment durable de sécurité.</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="split-grid parents-details">
-          <article class="card">
-            <div class="card-media-row">
-              <div>
-                <h3>Transmissions &amp; Livre de voyage</h3>
-                <ul class="clean-list">
-                  <li><strong>Transmissions orales :</strong> matin et soir (10 min max) sur le sommeil, les repas, les changes, l’humeur et la santé.</li>
-                  <li><strong>Tableau &amp; cahier de liaison :</strong> suivi écrit complémentaire au quotidien.</li>
-                  <li><strong>Photos rassurantes :</strong> envoyées ponctuellement par message avec votre accord.</li>
-                  <li><strong>Livre de voyage :</strong> album de photos et dessins souvenirs remis à la fin du contrat.</li>
-                </ul>
-              </div>
-              <img src="assets/images/souvenirs-parents.png" alt="Cahier de souvenirs et transmissions avec les parents" class="side-illustration" loading="lazy">
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>Dossier d’accueil &amp; documents à préparer</h3>
-            <ul class="clean-list">
-              <li>Contrat d’accueil signé par les deux parents.</li>
-              <li>Autorisations écrites : sorties, soins / administration de médicaments, urgence médicale et droit à l’image (prise de photos).</li>
-              <li>Copie du carnet de vaccinations de l’enfant à jour.</li>
-              <li>Ordonnance médicale en cours de validité (si traitement ou antipyrétique).</li>
-              <li>Livret de familiarisation complété ensemble avant le début de l’accueil.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 07. CONTACT -->
-    <section class="section" id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <div class="contact-box">
-          <div>
-            <p class="section-tag">07. Contact &amp; Rencontre</p>
-            <h2 id="contact-title">Je suis ravie d’accueillir votre enfant !</h2>
-            <p>
-              Vous recherchez un accueil chaleureux, sécurisant et respectueux du rythme de votre enfant à Antony ?
-              N’hésitez pas à me contacter pour échanger sur vos besoins et convenir d’une première rencontre.
-            </p>
-          </div>
-          <div class="contact-cards">
-            <div class="contact-item">
-              <span class="contact-label">Adresse d’accueil</span>
-              <strong>4, parvis du Breuil<br>92160 Antony</strong>
-            </div>
-            <div class="contact-item">
-              <span class="contact-label">Téléphone</span>
-              <a href="tel:+33665739223">06 65 73 92 23</a>
-            </div>
-            <div class="contact-item">
-              <span class="contact-label">E-mail</span>
-              <a href="mailto:zaineb.herbag@gmail.com">zaineb.herbag@gmail.com</a>
-            </div>
-          </div>
-        </div>
+        <button class="btn btn-sun btn-print-lg" type="button" data-print>
+          <svg class="ico" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 7V3h10v4M5 14H3V8h14v6h-2M5 12h10v5H5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          Imprimer ou enregistrer en PDF
+        </button>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>
-        <strong>Zaineb HERBAG</strong> — Assistante maternelle agréée à Antony (92160) • Agrément pour 2 enfants.
-      </p>
-      <p class="footer-note">
-        Accueil conforme aux principes de la Charte nationale pour l’accueil du jeune enfant.
-      </p>
+    <div class="container">
+      <p>© <span id="annee">2026</span> Zaineb Herbag – Assistante maternelle agréée à Antony. Projet d'accueil réalisé dans le respect de la charte nationale pour l'accueil du jeune enfant.</p>
+      <p><a href="#haut">↑ Retour en haut</a></p>
     </div>
   </footer>
-
-  <!-- Lightbox accessible -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
-    <div class="lightbox-backdrop js-lightbox-close"></div>
-    <div class="lightbox-dialog">
-      <button type="button" class="lightbox-close js-lightbox-close" aria-label="Fermer l'aperçu">&times;</button>
-      <img id="lightbox-img" src="" alt="">
-      <p id="lightbox-caption"></p>
-    </div>
-  </div>
 
   <script src="js/main.js"></script>
 </body>
